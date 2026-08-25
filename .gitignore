@@ -1,0 +1,14 @@
+# Local test artefacts and scratch files. The submission consists of exactly
+# two tracked files: CMakeLists.txt and src/main.cpp.
+tools/
+sample/
+sample.zip
+.work/
+build/
+*.csv
+*.o
+lp
+lp_t
+gen
+oracle
+.DS_Store
